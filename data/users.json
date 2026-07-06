@@ -1,0 +1,18 @@
+[
+  {
+    "id": "8c225753-842c-4441-81d4-482a73e68e41",
+    "name": "Minh Chi",
+    "email": "chinm.t2.2225@gmail.com",
+    "passwordHash": "b9a398e23b67e26dd5f5dbb09ab9fce7e332d1cd8948aec5c49121b174fe59b6cb8a095b0f8db840f04706c877a36f2a5bf432c8669e1e96c7ccedcf907ca714",
+    "salt": "db99ddc048b1b4ce47a6682cf0972870",
+    "createdAt": "2026-05-22T04:28:01.592Z"
+  },
+  {
+    "id": "534b4497-da7d-44d2-add1-03eebcf6a068",
+    "name": "ccc",
+    "email": "cm@gmail.com",
+    "passwordHash": "7658948f403690c24ceaf5e559059531f37ca4d978814eee9842763f3f09c6d9007b0987deac4c73383d9fc04817332fd772cbacda776588bf49dcc77d557fe2",
+    "salt": "efb2f9ab47408cd7aa24e139e4e1d3d0",
+    "createdAt": "2026-05-22T12:25:55.647Z"
+  }
+]
